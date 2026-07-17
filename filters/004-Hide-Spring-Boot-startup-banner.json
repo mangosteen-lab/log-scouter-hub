@@ -1,0 +1,11 @@
+{
+  "name": "Hide Spring Boot startup banner",
+  "description": "Drop the framework's own start-up chatter.",
+  "filter": {
+    "field": "module",
+    "op": "contains",
+    "value": "org.springframework.boot",
+    "action": "exclude",
+    "enabled": true
+  }
+}

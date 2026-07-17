@@ -1,0 +1,11 @@
+{
+  "name": "Errors only",
+  "description": "Keep only ERROR lines.",
+  "filter": {
+    "field": "level",
+    "op": "equals",
+    "value": "ERROR",
+    "action": "include",
+    "enabled": true
+  }
+}

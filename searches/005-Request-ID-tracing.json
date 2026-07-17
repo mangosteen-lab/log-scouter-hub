@@ -1,0 +1,5 @@
+{
+  "name": "Request-ID tracing",
+  "description": "Request, trace, correlation and span identifiers.",
+  "query": "/request[-_]?id|trace[-_]?id|correlation[-_]?id|x-request-id|span[-_]?id/"
+}

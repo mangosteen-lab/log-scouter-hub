@@ -1,0 +1,11 @@
+{
+  "name": "Hide DEBUG",
+  "description": "Drop DEBUG-level lines to leave INFO and worse.",
+  "filter": {
+    "field": "level",
+    "op": "equals",
+    "value": "DEBUG",
+    "action": "exclude",
+    "enabled": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Hide TRACE",
+  "description": "Drop TRACE-level lines: the noisiest level, rarely what you are after.",
+  "filter": {
+    "field": "level",
+    "op": "equals",
+    "value": "TRACE",
+    "action": "exclude",
+    "enabled": true
+  }
+}

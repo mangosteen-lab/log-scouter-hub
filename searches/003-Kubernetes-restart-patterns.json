@@ -1,0 +1,5 @@
+{
+  "name": "Kubernetes restart patterns",
+  "description": "Pod/container restarts, CrashLoopBackOff, OOM kills and probe failures.",
+  "query": "/kubernetes|k8s|pod|container|kubelet/ /restart|restarted|crashloopbackoff|oomkilled|back-off|liveness|readiness/"
+}

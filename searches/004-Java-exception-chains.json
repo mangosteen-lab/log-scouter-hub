@@ -1,0 +1,5 @@
+{
+  "name": "Java exception chains",
+  "description": "Java stack traces, exceptions and caused-by chains.",
+  "query": "/exception|caused[[:space:]]+by|stacktrace|java[.]|javax[.]|org[.]springframework/"
+}

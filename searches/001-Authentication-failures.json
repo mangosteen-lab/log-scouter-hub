@@ -1,0 +1,5 @@
+{
+  "name": "Authentication failures",
+  "description": "Login, token, authorization and HTTP 401/403 failures.",
+  "query": "/auth|login|signin|token|oauth|saml|ldap/ /fail(ed|ure)?|denied|invalid|unauthorized|forbidden|401|403/"
+}

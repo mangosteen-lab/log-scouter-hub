@@ -1,0 +1,5 @@
+{
+  "name": "Database connection exhaustion",
+  "description": "Database pool exhaustion, connection timeouts and max-connection pressure.",
+  "query": "/database|db|jdbc|sql|postgres|mysql|oracle/ /connection|pool/ /exhausted|timeout|timed[[:space:]]*out|max(ed)?[[:space:]]*out|too[[:space:]]+many|refused/"
+}
